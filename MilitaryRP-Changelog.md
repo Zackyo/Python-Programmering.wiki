@@ -1,1 +1,3 @@
-Welcome to the MilitaryRP wiki!
+# Changelog
+## 02.02.2017
+Test
