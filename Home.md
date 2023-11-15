@@ -1,1 +1,1 @@
-Welcome to the MilitaryRP wiki!
+Python Programmering repo inneholder egenutviklede skript som er åpen for alle.
